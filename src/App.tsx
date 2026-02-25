@@ -29,7 +29,7 @@ const Portfolio: React.FC = () => {
     <div className="portfolio-container">
       <aside className="left-pane" style={{ color: leftTextColor }}>
         <div className="identity-card">
-          <img src="headshot_blurred.jpg" alt="Erich" className="profile-img" style={{ borderColor: leftTextColor }} />
+          <img src={`${import.meta.env.BASE_URL}/headshot_blurred.jpg`} alt="Erich" className="profile-img" style={{ borderColor: leftTextColor }} />
           <h1>Erich Choudhury</h1>
           <div className="social-links">
             <a href="https://github.com/EChoudhury" style={{ color: leftTextColor }}><FaGithub size={28} /></a>

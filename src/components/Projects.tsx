@@ -30,7 +30,7 @@ const ProjectGrid: React.FC<ProjectGridProps> = ({ gridTitle, subProjects }) => 
               onClick={() => toggleExpand(i)}
             >
               <div className="grid-thumbnail-box">
-                <img src={sub.image} alt={sub.title} />
+                <img src={`${import.meta.env.BASE_URL}${sub.image}`} alt={sub.title} />
               </div>
 
               <div className="grid-text-content">

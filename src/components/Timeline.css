@@ -2,7 +2,7 @@
   display: flex;
   flex-direction: column;
   width: 100%;
-  margin-top: 1.5rem;
+  height: auto; 
 }
 
 .timeline-item {
@@ -11,106 +11,81 @@
   width: 100%;
 }
 
-/* 1. Left Side: Year */
 .timeline-date {
-  flex: 0 0 18%;
+  flex: 0 0 5.5rem; 
   text-align: right;
-  padding-right: 15px;
+  padding-right: 1.2rem;
   font-family: 'Cardo', serif;
-  font-size: 0.95rem;
-  padding-top: 4px;
+  font-size: clamp(0.85rem, 1.2vw, 1rem);
+  padding-top: 0.5rem;
+  opacity: 0.9;
 }
 
-.timeline-category-title {
-    font-size: 1.2rem;
-    margin-left: 3rem;
-}
-
-/* 2. Center: Marker (Dot & Line) */
 .timeline-marker {
   display: flex;
   flex-direction: column;
   align-items: center;
   position: relative;
-  width: 20px;
+  width: 1.5rem; 
 }
 
 .timeline-dot {
-  width: 12px;          /* Slightly smaller dot */
-  height: 12px;
-  border: 2px solid currentColor;
+  width: 10px;
+  height: 10px;
+  border: 1.5px solid currentColor;
   background-color: transparent;
   border-radius: 50%;
   z-index: 2;
-  margin-top: 8px;      /* Vertical anchor point */
+  margin-top: 0.75rem; 
 }
 
 .timeline-line {
   position: absolute;
-  top: 24px;
+  top: 2.0rem; 
   bottom: 0;
   width: 1px;
   background-color: currentColor;
-  opacity: 0.3;
+  opacity: 0.2;
   z-index: 1;
 }
 
-/* 3. Right Side: Text */
 .timeline-content {
   flex: 1;
-  padding-left: 15px;
-  padding-bottom: 1.5rem; 
+  padding-left: 1.2rem;
+  padding-bottom: 2rem;
 }
 
 .timeline-title {
   margin: 0;
-  font-size: 1.1rem;
-  font-weight: bold;
-  line-height: 1.2;
+  font-size: clamp(1rem, 1.5vw, 1.1rem);
+  font-weight: 600;
+  line-height: 1.3;
 }
 
 .timeline-company {
-  margin: 4px 0 0 0;
-  opacity: 0.8;
-  font-size: 0.9rem;
+  margin: 0.3rem 0 0 0;
+  opacity: 0.7;
+  font-size: clamp(0.85rem, 1vw, 0.95rem);
 }
 
-/* --- Mobile View Adjustments --- */
-@media (max-width: 900px) {
-  .timeline-item {
-    min-height: auto;
+
+@media (max-width: 950px) and (pointer: coarse),
+       (max-height: 700px) and (pointer: coarse),
+       (max-aspect-ratio: 12/10), (min-aspect-ratio: 25/10) {
+  .timeline-date {
+    /* Narrow the year column for mobile */
+    flex: 0 0 4rem;
+    padding-right: 0.8rem;
   }
   
-  .timeline-date {
-    flex: 0 0 2rem;
-    font-size: 0.85rem;
-  }
-
   .timeline-content {
+    padding-left: 0.8rem;
     padding-bottom: 1.5rem;
   }
 
-  .timeline-content {
-    flex: 1;
-    padding-left: 0.5rem;
-    padding-bottom: 1.5rem; 
-  }
-
-  .timeline-title {
-    margin: 0;
-    font-size: 1.1rem;
-    font-weight: bold;
-    line-height: 1.2;
-  }
-
-  .timeline-company {
-    margin: 4px 0 0 0;
-    opacity: 0.8;
-    font-size: 0.9rem;
-  }
-
   .timeline-category-title {
+    margin-left: 0;
+    margin-bottom: 1.5rem;
     font-size: 1.2rem;
-    margin-left: 0rem;
   }
 }

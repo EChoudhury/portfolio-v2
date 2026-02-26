@@ -64,8 +64,8 @@ const Portfolio: React.FC = () => {
             {/* 3. RESUME SECTION */}
             <section className="snap-section" id="resume" data-sidebar-color={page.sectionThreeTextColor} style={{ backgroundColor: page.sectionThreeTextColor }}>
               <div className="content-box" id="resume-section">
-                <h2 className="section-label">Resume</h2>
-                <h1 className="main-title">{page.resumeTitle}</h1>
+                {/* <h2 className="section-label">Resume</h2> */}
+                {/* <h1 className="main-title">{page.resumeTitle}</h1> */}
 
                 {/* Experience Timeline */}
                 <div className="resume-timeline-group">

@@ -166,8 +166,19 @@
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* --- Mobile View Adjustments --- */
-@media (max-width: 950px) or (max-height: 750px) {
+@media (max-width: 1236px) {
+  .grid-item .tag-container {
+    visibility: hidden;
+  }
+
+  .grid-item.expanded .tag-container {
+    visibility: visible;
+  }
+}
+
+@media (max-width: 950px) and (pointer: coarse),
+       (max-height: 700px) and (pointer: coarse),
+       (max-aspect-ratio: 12/10), (min-aspect-ratio: 25/10)  {
   .grid-item .tag-container {
     visibility: hidden;
   }

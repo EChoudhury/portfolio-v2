@@ -139,7 +139,12 @@ a:hover {
 
 #resume-section {
   width: 100%;
-  max-width: 800px; 
+  max-width: 90vw; 
+  max-height: 100vh;
+  overflow-y: auto;
+  /* make scrollwheel invisible */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
   text-align: left;
 }
 
@@ -153,10 +158,20 @@ a:hover {
 }
 
 /* Responsive Mobile Layout */
-@media (max-width: 900px) or (max-height: 750px){
+@media (max-width: 900px) and (pointer: coarse),
+       (max-height: 700px) and (pointer: coarse),
+       (max-aspect-ratio: 12/10), (min-aspect-ratio: 25/10) {
   .portfolio-container {
     flex-direction: column;
     overflow-y: auto;
+  }
+
+  /* Center the content vertically*/
+  #about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
   }
 
   .profile-img {
@@ -208,15 +223,5 @@ a:hover {
     padding-top: 5rem;
     padding-bottom: 5rem;
     display: block;
-  }
-}
-
-@media (max-width: 500px) {
-  .profile-img {
-    width: 50%;
-    max-height: 100%;
-    object-fit: cover; 
-    border-radius: 50%;
-    border: 1px solid black;
   }
 }
